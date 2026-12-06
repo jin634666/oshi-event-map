@@ -1,4 +1,4 @@
-window.EXHIBIT_DATA = {"updated":"2026-11-30","items":[
+window.EXHIBIT_DATA = {"updated":"2026-12-07","items":[
 {"title":"毛利悠子 Recompose 第60回ヴェネチア・ビエンナーレ日本館帰国展","museum":"横浜美術館","pref":"神奈川","start":"2026-07-24","end":"2026-11-23","genre":"現代美術","scale":"M","official":null,"source":"https://yokohama.art.museum/exhibition/"},
 {"title":"マリー・アントワネット・スタイル","museum":"横浜美術館","pref":"神奈川","start":"2026-08-01","end":"2026-11-23","genre":"デザイン","scale":"L","official":"https://yokohama.art.museum/exhibition/202608_marie2026/","source":"https://yokohama.art.museum/exhibition/202608_marie2026/"},
 {"title":"多田美波―光、凛と ゆれる","museum":"東京都現代美術館","pref":"東京","start":"2026-08-29","end":"2026-12-06","genre":"現代美術","scale":"M","official":null,"source":"https://www.tokyoartbeat.com/articles/-/recommended-exhibitions-tokyo-in-2026-202606"},
@@ -86,7 +86,7 @@ window.EXHIBIT_DATA = {"updated":"2026-11-30","items":[
 {"title":"ジミー大西『ホームタウン』京都展","museum":"京都文化博物館","pref":"京都","start":"2026-12-05","end":"2027-02-07","genre":"現代美術","scale":"M","official":"https://www.bunpaku.or.jp/exhi_special_post/20261205-20270207/","source":"https://artexhibition.jp/topics/news/20260814-AEJ2969947/"},
 {"title":"彫る漆","museum":"根津美術館","pref":"東京","start":"2026-12-05","end":"2027-01-17","genre":"工芸","scale":"S","official":null,"source":"https://www.tokyoartbeat.com/articles/-/recommended-exhibitions-tokyo-in-2026-202606"},
 {"title":"キュレーターズ・アイ 古屋崇久展 工作放棄地","museum":"山梨県立美術館","pref":"山梨","start":"2026-12-08","end":"2027-02-28","genre":"現代美術","scale":"S","official":null,"source":"https://artscape.jp/exhibitions/83673/"},
-{"title":"八木一夫、その家族（仮）","museum":"千葉市美術館","pref":"千葉","start":"2026-12-09","end":"2027-02-11","genre":"工芸","scale":"M","official":null,"source":"https://www.ccma-net.jp/exhibitions/"},
+{"title":"八木一夫、その家族","museum":"千葉市美術館","pref":"千葉","start":"2026-12-09","end":"2027-02-11","genre":"工芸","scale":"M","official":"https://www.ccma-net.jp/exhibitions/special/26-12-9-27-2-11/","source":"https://www.ccma-net.jp/exhibitions/special/26-12-9-27-2-11/"},
 {"title":"超定番！浮世絵東海道おすすめスポット","museum":"中山道広重美術館","pref":"岐阜","start":"2026-12-10","end":"2027-02-23","genre":"浮世絵","scale":"S","official":"https://hiroshige-ena.jp/","source":"https://hiroshige-ena.jp/"},
 {"title":"法華経の美術――つくるとは、願うこと","museum":"サントリー美術館","pref":"東京","start":"2026-12-12","end":"2027-02-07","genre":"古美術","scale":"M","official":null,"source":"https://www.museum.or.jp/event/123113"},
 {"title":"あなたの知らない浮世絵師たち","museum":"太田記念美術館","pref":"東京","start":"2026-12-12","end":"2027-01-17","genre":"浮世絵","scale":"S","official":null,"source":"https://www.tokyoartbeat.com/articles/-/recommended-exhibitions-tokyo-in-2026-202606"},
